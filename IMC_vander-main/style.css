@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('desktop-de-belas-paisagens-01lrbs4zkjh7gyt6.jpg');
+    background-size: cover;
+    background-position: center 30%;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, 'Roboto', sans-serif;
+    backdrop-filter: brightness(0.96);
+    padding: 1rem;
+}
+
+/* Caixa principal - cores renovadas */
+.caixaApp {
+    background-color: rgba(255, 248, 245, 0.95);
+    backdrop-filter: blur(2px);
+    width: 520px;
+    max-width: 100%;
+    padding: 28px 24px 32px 24px;
+    border-radius: 40px;
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.2), 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease;
+    border: 1px solid rgba(255, 255, 245, 0.7);
+}
+
+/* Área de texto original */
+.texto {
+    width: 100%;
+    height: 130px;
+    border: none;
+    outline: none;
+    background-color: #f4ede8;
+    color: #4a2e3b;
+    padding: 18px 16px;
+    border-radius: 28px;
+    font-size: 1rem;
+    font-weight: 450;
+    resize: vertical;
+    font-family: inherit;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.02), 0 1px 0 rgba(255, 255, 240, 0.8);
+}
+
+.texto:focus {
+    background-color: #fff9f5;
+    box-shadow: 0 0 0 3px rgba(180, 110, 100, 0.2), inset 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.texto::placeholder {
+    color: #bc9a8b;
+    font-weight: 400;
+}
+
+/* Container dos selects e botão */
+.caixa-interna {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 18px auto 22px auto;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/* Seletores de idioma - cores renovadas */
+.idioma {
+    flex: 1;
+    border: none;
+    padding: 12px 16px;
+    background-color: #efe3dc;
+    color: #3f2c27;
+    border-radius: 60px;
+    outline: none;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.9rem;
+    font-family: inherit;
+    transition: all 0.2s;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.02), 0 1px 1px rgba(255, 245, 235, 0.8);
+}
+
+.idioma:hover {
+    background-color: #e6d6ce;
+}
+
+.idioma:focus {
+    outline: 2px solid #cbaca0;
+    background-color: #f9ede6;
+}
+
+/* Botão de trocar idiomas - cores suaves */
+button {
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    background-color: #e5d4cb;
+    cursor: pointer;
+    color: #8a5a4b;
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+button:hover {
+    background-color: #dac2b6;
+    color: #5e3a2e;
+    transform: scale(0.96);
+    opacity: 0.95;
+}
+
+button:active {
+    transform: scale(0.93);
+}
+
+.swap-icon {
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1;
+    pointer-events: none;
+}
+
+/* Área de tradução */
+.tradução {
+    padding: 12px 16px 18px 16px;
+    background-color: #f9f0ea;
+    border-radius: 32px;
+    margin-top: 6px;
+}
+
+.titulo-traducao {
+    color: #9b6b5e;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 12px;
+    border-radius: 20px;
+    display: inline-block;
+    background: rgba(155, 107, 94, 0.12);
+    padding: 4px 12px;
+}
+
+.traducao {
+    font-size: 1.1rem;
+    line-height: 1.45;
+    color: #3b2c2a;
+    font-weight: 470;
+    word-break: break-word;
+    white-space: pre-wrap;
+    min-height: 80px;
+}
+
+/* Mensagem de status */
+.status-msg {
+    font-size: 0.75rem;
+    color: #bc9a8b;
+    text-align: right;
+    margin-top: 12px;
+    padding-right: 8px;
+}
+
+/* Responsividade */
+@media (max-width: 550px) {
+    .caixaApp {
+        padding: 20px 18px;
+    }
+    
+    .caixa-interna {
+        gap: 8px;
+    }
+    
+    .idioma {
+        padding: 10px 12px;
+        font-size: 0.8rem;
+    }
+    
+    button {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .texto {
+        height: 110px;
+        padding: 14px;
+    }
+    
+    .traducao {
+        font-size: 0.95rem;
+    }
+}
+
+.idioma option {
+    background-color: rgb(146, 146, 148);
+    color: rgb(230, 230, 234);
+}
